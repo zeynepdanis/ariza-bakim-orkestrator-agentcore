@@ -1,0 +1,35 @@
+# Python 3.11+ (test edildi: 3.14). Tum bagimliliklar lokal calisir; internet/API key gerekmez.
+# (Modeller Ollama uzerinden lokal cekilir — asagidaki README'ye bakin.)
+
+# --- LangGraph / LangChain orkestrasyon ---
+langgraph>=1.2,<2
+langchain>=1.3,<2
+langchain-core>=1.4,<2
+langchain-ollama>=1.1,<2          # DORMANT: Bedrock backend'i artik kullanmiyor (geriye donuk referans)
+langchain-aws>=1.0,<2             # ChatBedrockConverse: ReAct tool-calling yolu (Bedrock Converse API)
+
+# --- MCP (Model Context Protocol) ---
+mcp>=1.27                          # standart MCP Python SDK (FastMCP server'lar)
+langchain-mcp-adapters>=0.3        # MCP araclarini LangChain tool olarak baglar
+
+# --- RAG ---
+chromadb>=1.5                      # vektor deposu (yoksa retriever otomatik numpy-cosine'e duser)
+
+# --- Veri / sinyal / gorsel ---
+numpy>=2.0
+pandas>=2.2
+pillow>=10                         # demo gorsellerini uretmek icin
+
+# --- Cikti ---
+reportlab>=4.0                     # PDF rapor
+
+# --- Arayuz (backend API; frontend ayri React/Vite uygulamasi: frontend/) ---
+fastapi>=0.110                     # REST API (server/api.py)
+uvicorn[standard]>=0.27            # ASGI sunucu
+python-multipart>=0.0.9            # dosya yukleme (kullanici fotografi)
+
+# --- HTTP (Ollama REST) ---
+requests>=2.31
+
+# --- AWS Bedrock ---
+boto3>=1.34,<2                     # AWS SDK: bedrock-runtime (Converse/InvokeModel) + bedrock (list_foundation_models)

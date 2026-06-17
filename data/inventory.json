@@ -1,0 +1,41 @@
+{
+  "warehouse": "Hat-1 Merkez Depo",
+  "parts": [
+    {
+      "part_code": "SEAL-RED-204",
+      "name": "Redüktör keçesi (yağ keçesi) 204",
+      "qty_on_hand": 5,
+      "min_stock": 2,
+      "location": "Raf D3-12",
+      "unit_price_try": 480.0,
+      "lead_time_days": 3
+    },
+    {
+      "part_code": "BRG-6209-2RS",
+      "name": "Rulman 6209-2RS (pres yatağı)",
+      "qty_on_hand": 0,
+      "min_stock": 1,
+      "location": "Raf A1-04",
+      "unit_price_try": 1250.0,
+      "lead_time_days": 7
+    },
+    {
+      "part_code": "OIL-ISO-VG220",
+      "name": "Redüktör yağı ISO VG220 (1L)",
+      "qty_on_hand": 18,
+      "min_stock": 4,
+      "location": "Raf D3-15",
+      "unit_price_try": 220.0,
+      "lead_time_days": 2
+    },
+    {
+      "part_code": "BELT-CONV-A45",
+      "name": "Konveyör kayışı A45",
+      "qty_on_hand": 7,
+      "min_stock": 2,
+      "location": "Raf B2-09",
+      "unit_price_try": 640.0,
+      "lead_time_days": 5
+    }
+  ]
+}

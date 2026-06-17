@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.pyc
+rag/.chroma/
+.DS_Store
+
+# IDE / arac onbellekleri
+.vscode/
+.kiro/
+.hypothesis/
+.pytest_cache/
+frontend/node_modules/
+
+# Calisma ciktilari + KISISEL VERI (gonderilen mailler, run kayitlari, yuklemeler)
+outputs/*.pdf
+outputs/work_orders*.json
+outputs/procurement_requests.json
+outputs/sent_emails/
+outputs/runs/
+outputs/uploads/
+
+# Sirlar (asla commit etme)
+.env
+.env.*
+*.pem
+*.key
+.aws/
+credentials

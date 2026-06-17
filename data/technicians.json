@@ -1,0 +1,49 @@
+{
+  "technicians": [
+    {
+      "id": "T-01",
+      "name": "Ahmet Yılmaz",
+      "skills": [
+        "mekanik",
+        "hizalama",
+        "konveyör"
+      ],
+      "shift": "gündüz",
+      "available": true
+    },
+    {
+      "id": "T-02",
+      "name": "Elif Demir",
+      "skills": [
+        "redüktör",
+        "keçe",
+        "yağlama",
+        "robotik"
+      ],
+      "shift": "gündüz",
+      "available": true
+    },
+    {
+      "id": "T-03",
+      "name": "Mehmet Kaya",
+      "skills": [
+        "rulman",
+        "pres",
+        "hidrolik"
+      ],
+      "shift": "gündüz",
+      "available": true
+    },
+    {
+      "id": "T-04",
+      "name": "Zeynep Arslan",
+      "skills": [
+        "elektrik",
+        "sensör",
+        "PLC"
+      ],
+      "shift": "gece",
+      "available": false
+    }
+  ]
+}
